@@ -6,7 +6,6 @@ def load_unsw_data(path):
 
     Args: path (str): Path to CSV file.
 
-    Returns:
-        pd.DataFrame: Raw dataset.
+    Returns: pd.DataFrame: Raw dataset.
     """
     return pd.read_csv(path)
